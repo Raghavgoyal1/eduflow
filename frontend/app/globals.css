@@ -1,0 +1,38 @@
+:root {
+  --bg: #0f1115;
+  --panel: #171a21;
+  --panel-border: #262a35;
+  --text: #e8eaed;
+  --text-dim: #9aa0ac;
+  --accent: #6c8cff;
+  --accent-dim: #3d4b8a;
+  --tutor: #6c8cff;
+  --quiz: #ff9d6c;
+  --notes: #6cffb0;
+  --planner: #d66cff;
+  --danger: #ff6c6c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+::selection {
+  background: var(--accent-dim);
+}

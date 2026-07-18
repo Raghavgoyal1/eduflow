@@ -1,0 +1,154 @@
+.main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 20px 80px;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.subtitle {
+  color: var(--text-dim);
+  margin: 0;
+  font-size: 15px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+}
+
+.input {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--accent);
+}
+
+.button {
+  padding: 14px 22px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: #0f1115;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.button:disabled {
+  background: var(--accent-dim);
+  cursor: not-allowed;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.exampleChip {
+  border: 1px solid var(--panel-border);
+  background: transparent;
+  color: var(--text-dim);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.exampleChip:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.error {
+  margin-top: 20px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(255, 108, 108, 0.1);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  font-size: 14px;
+}
+
+.results {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.badgeTutor {
+  background: rgba(108, 140, 255, 0.15);
+  color: var(--tutor);
+}
+
+.badgeQuiz {
+  background: rgba(255, 157, 108, 0.15);
+  color: var(--quiz);
+}
+
+.badgeNotes {
+  background: rgba(108, 255, 176, 0.15);
+  color: var(--notes);
+}
+
+.badgePlanner {
+  background: rgba(214, 108, 255, 0.15);
+  color: var(--planner);
+}
+
+.cardBody {
+  white-space: pre-wrap;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+  margin: 0;
+}
+
+.empty {
+  margin-top: 40px;
+  color: var(--text-dim);
+  font-size: 14px;
+  text-align: center;
+}
